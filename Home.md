@@ -1,4 +1,5 @@
-Welcome to the geofcm.jl wiki!
+RユーザーのためのJulia100問100答
+http://bicycle1885.hatenablog.com/entry/2016/12/13/205646
 
 # Pkg
 
@@ -11,7 +12,12 @@ x = DataFrame(a = 1:5, b = 1:5)
 
 # matrix
 
+## Create
 x = reshape(1:10, 2, 5)
+
+## Calc
+
+rowSums: `sum(x, dims = 2)`
 
 # Random numbers
 
